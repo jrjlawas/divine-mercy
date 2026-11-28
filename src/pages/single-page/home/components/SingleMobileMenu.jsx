@@ -10,6 +10,7 @@ import {
   FaLinkedinIn,
   FaLocationDot,
   FaPhoneVolume,
+  FaAngleDown,
   FaXmark,
   FaYoutube,
 } from "react-icons/fa6";
@@ -56,8 +57,24 @@ const SingleMobileMenu = () => {
             <li>
               <a href="/raffle">Raffle Fundraiser</a>
             </li>
-            <li>
+            {/* <li>
               <a href="/contact">Church Construction</a>
+            </li> */}
+            <li>
+              <a href="#">
+                Church Services{" "}
+                <FaAngleDown className="fa-solid fa-angle-down align-bottom" />
+              </a>
+              <ul className="dropdown-padding">
+                <li>
+                  <Link
+                    to="https://main.d37ac9kq31d2qz.amplifyapp.com/"
+                    target="_"
+                  >
+                    Donations
+                  </Link>
+                </li>
+              </ul>
             </li>
             <li>
               <a href="/contact">Contact Us</a>
