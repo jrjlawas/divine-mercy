@@ -2,7 +2,7 @@ import logo1Img from "@/assets/img/divine-img/logos/logo80.jpg";
 import useScrollEvent from "@/hooks/useScrollEvent";
 import { Link } from "react-router";
 import SingleMobileMenu from "../../divine-components/mobileHeader";
-import { FaArrowRight } from "react-icons/fa6";
+import { FaArrowRight, FaAngleDown } from "react-icons/fa6";
 import { Col, Container, Row } from "react-bootstrap";
 const Header = () => {
   const { scrollY } = useScrollEvent();
@@ -32,8 +32,24 @@ const Header = () => {
                       <li>
                         <a href="/raffle">Raffle Fundraiser</a>
                       </li>
-                      <li>
+                      {/* <li>
                         <a href="/church-construction">Church Construction</a>
+                      </li> */}
+                      <li>
+                        <a href="#">
+                          Church Services{" "}
+                          <FaAngleDown className="fa-solid fa-angle-down align-bottom" />
+                        </a>
+                        <ul className="dropdown-padding">
+                          <li>
+                            <Link
+                              to="https://main.d37ac9kq31d2qz.amplifyapp.com/"
+                              target="_"
+                            >
+                              Donations
+                            </Link>
+                          </li>
+                        </ul>
                       </li>
                       <li>
                         <a href="/contact">Contact Us</a>
